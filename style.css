@@ -1,0 +1,59 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3a8a, #7c3aed);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Glass Effect Core */
+.glass-nav, .glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px); /* Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-nav {
+    width: 90%;
+    margin-top: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.glass-card {
+    margin-top: 100px;
+    padding: 50px;
+    text-align: center;
+    color: white;
+    max-width: 600px;
+}
+
+button {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background: white; color: #1e3a8a; }
+
+/* Decorative Background Elements */
+.background-circles .circle {
+    position: absolute;
+    background: linear-gradient(to right, #ff00cc, #3333ff);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.circle:nth-child(1) { width: 300px; height: 300px; top: -50px; left: -50px; }
+.circle:nth-child(2) { width: 200px; height: 200px; bottom: 50px; right: 50px; }
